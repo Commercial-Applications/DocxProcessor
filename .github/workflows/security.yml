@@ -31,7 +31,7 @@ jobs:
 
       # Fails the job if any dependency has a known vulnerability.
       - name: Run OSV-Scanner
-        uses: google/osv-scanner-action/osv-scanner-action@v2.7.1
+        uses: google/osv-scanner-action/osv-scanner-action@v2.8.0
         with:
           scan-args: |-
             --lockfile=requirements.txt
